@@ -7,3 +7,5 @@ The program uses event-driven programming through button clicks and keyboard inp
 I added comments throughout the code to explain important sections, such as the login panel, password checking, labels, and game setup. I also included file writing using `FileWriter` and `IOException`, which allows the program to save or record game-related information.
 
 Overall, my program meets the requirements because it includes a working Java Swing GUI, layout manager, event-driven programming, animation, inheritance, collision detection, and file handling.
+
+https://codehs.com/sandbox/id/new-sandbox-program-6x7drJ?filepath=SpaceShooterGame.java
